@@ -833,7 +833,7 @@ html { scroll-behavior: smooth; }
 ================================= */
 
 .Contact {
-    min-height: 670px;
+    min-height: 970px;
     position: relative;
     display: flex;
     align-items: center;
@@ -879,30 +879,135 @@ html { scroll-behavior: smooth; }
 
 .social-icons {
     display: flex;
+    vertical-align: middle;
     gap: 10px;
     margin-top: 12px;
     margin-left: 15px;
 }
 
 /* Right side */
+.F {
+    z-index: 10;
+}
 .Frame-Contact {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: aqua;
+    background-color: #FBE8D7;
     height: 500px;
     width: 750px;
     border: 2px solid;
-    border-radius: 20px;
-    border-color: #080808;
+    border-radius: 50px;
+    border-color: #A85C40;
+    z-index: 10;
 }
 
 .Search-1 {
+    margin-top: 50px;
     display: flex;
     gap: 20px;
 }
 
 .Search-2 {
+    margin-top: 30px;
     display: flex;
     flex-direction: column;
+
+}
+
+.Button {
+    display: flex;
+    align-items: center;
+}
+
+.search-0 {
+    height: 60px;
+    width: 300px;
+    background-color: #F7E4D2;
+    border: 2px solid;
+    border-color: #A85C40;
+    border-radius: 15px;
+
+}
+
+.search-1 {
+    height: 60px;
+    width: 300px;
+    background-color: #F7E4D2;
+    border: 2px solid;
+    border-color: #A85C40;
+    border-radius: 15px;
+
+}
+
+.search-2 {
+    height: 60px;
+    width: 620px;
+    background-color: #F7E4D2;
+    border: 2px solid;
+    border-color: #A85C40;
+    border-radius: 15px;
+
+}
+
+.search-3 {
+    margin-top: 30px;
+    padding-top: 10px;
+    padding-bottom: 150px;
+    width: 620px;
+    background-color: #F7E4D2;
+    border: 2px solid;
+    border-color: #A85C40;
+    border-radius: 10px;
+
+}
+
+.Btn {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    background-color: #A85C40;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 600px;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(168, 92, 64, 0.25);
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.Btn:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(168, 92, 64, 0.35);
+}
+
+/* Background-Img-Contact */
+
+.Contact-main-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}   
+.Bg1 {
+    position: absolute;
+    height: 1000px;
+}
+
+.Bg2 {
+    position: absolute;
+    left: 500px;
+    z-index: 1;
+}
+
+.Bg3 {
+    position: absolute;
+    left: 700px;
+    z-index: 2;
+    bottom: 10px;
+    
 }
