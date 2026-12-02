@@ -23,5 +23,306 @@
         </div>
 
     </nav>
+    <!-- Works and Portfolio Section -->
+    <main class="works-section">
+        <div class="works-header">
+            <h1>Works and Portfolio</h1>
+            <p>Moments we've beautifully curated.</p>
+        </div>
+
+        <!-- Pill Container ng Filter Buttons -->
+        <div class="filter-bar-wrapper">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterWorks('all', this)">All</button>
+                <button class="filter-btn" onclick="filterWorks('weddings', this)">Weddings</button>
+                <button class="filter-btn" onclick="filterWorks('birthday', this)">Birthday</button>
+                <button class="filter-btn" onclick="filterWorks('others', this)">Others</button>
+            </div>
+        </div>
+
+        <!-- Carousel Container (Arrows + Cards) -->
+        <div class="carousel-container">
+            <button class="carousel-arrow prev-arrow" onclick="slideCarousel(-1)" aria-label="Previous">&#10094;</button>
+
+            <div class="carousel-viewport" id="carouselViewport">
+                <div class="carousel-track" id="carouselTrack">
+
+                    <!-- ================= WEDDINGS ================= -->
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/wedding_proposal.jpg" alt="Crimson Floral Ring Proposal">
+                        </div>
+                        <div class="card-content">
+                            <h3>Crimson Floral Ring Proposal</h3>
+                            <p>A romantic evening proposal framed by a vibrant crimson floral ring arch, glowing "Will You Marry Me?" signage, and warm pathway lights.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/wedding_catering.jpg" alt="Garden Buffet and Chafing Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>Garden Buffet &amp; Chafing Setup</h3>
+                            <p>An inviting al fresco catering station with gleaming gold chafers, trailing greenery, crisp tableware, and lush garden surroundings.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/wedding_giveaways.jpg" alt="Curated Keepsakes and Giveaways">
+                        </div>
+                        <div class="card-content">
+                            <h3>Curated Keepsakes &amp; Giveaways</h3>
+                            <p>Thoughtfully packed guest favors featuring woven bags, personalized pouches, pocket mirrors, and keepsake plates tied with ribbon accents.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/wedding_work2.jpg" alt="Sunlit Glasshouse Table Styling">
+                        </div>
+                        <div class="card-content">
+                            <h3>Sunlit Glasshouse Table Styling</h3>
+                            <p>An intimate reception table beside floor-to-ceiling glass and greenery, styled with woven chargers, crystal glassware, and blush rose centerpieces.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/wedding_work1.jpg" alt="Grand Chandelier Ballroom Styling">
+                        </div>
+                        <div class="card-content">
+                            <h3>Grand Chandelier Ballroom Styling</h3>
+                            <p>A sweeping ballroom reception featuring crystal chandeliers, tiered floral stairs, warm table lamps, and dramatic atmospheric lighting.</p>
+                        </div>
+                    </div>
+
+                    <!-- ================= BIRTHDAY ================= -->
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_photoshoot.jpg" alt="Golden Hour Debut">
+                        </div>
+                        <div class="card-content">
+                            <h3>Golden Hour Debut</h3>
+                            <p>An intimate, dramatic portrait capturing the debutante in a shimmering gown bathed in warm golden light ahead of her milestone celebration.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_grazing table.jpg table.jpg" alt="Festive Grazing and Kakanin Spread">
+                        </div>
+                        <div class="card-content">
+                            <h3>Festive Grazing &amp; Kakanin Spread</h3>
+                            <p>A colorful, abundant spread of fresh fruits, sweets, snacks, and local treats styled to welcome guests with warmth and variety.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_booth.jpg" alt="Floral Scent and Photo Keepsake Bar">
+                        </div>
+                        <div class="card-content">
+                            <h3>Floral Scent &amp; Photo Keepsake Bar</h3>
+                            <p>A charming keepsake station accented with pastel florals, framed scent displays, and instant photo memories for guests to take home.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_cake.jpg" alt="Little Train 1st Birthday Cake">
+                        </div>
+                        <div class="card-content">
+                            <h3>Little Train 1st Birthday Cake</h3>
+                            <p>A sweet two-tiered sky-blue and cream cake topped with adorable teddy bears and a toy train for a joyful first birthday milestone.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_debut.jpg" alt="Eliana's 18th Grand Entrance">
+                        </div>
+                        <div class="card-content">
+                            <h3>Debutant's Grand Entrance</h3>
+                            <p>A timeless black-and-white moment as the debutante steps into her 18th birthday celebration alongside her loved ones and welcome styling.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/birthday_70th.jpg" alt="Fabulous 70th Floral Stage">
+                        </div>
+                        <div class="card-content">
+                            <h3>Fabulous 70th Floral Stage</h3>
+                            <p>A radiant pink and gold backdrop framed with lush florals, glowing accents, and a white settee honoring a beloved 70th birthday milestone.</p>
+                        </div>
+                    </div>
+
+                    <!-- ================= OTHERS ================= -->
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_photobooth.jpg" alt="Playful Photo Booth Props Bar">
+                        </div>
+                        <div class="card-content">
+                            <h3>Playful Photo Booth Props Bar</h3>
+                            <p>A lively assortment of witty handheld signboards, novelty glasses, and themed headbands arranged for fun, candid guest snapshots.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_backdrop.jpg" alt="Oh Baby Coral and Blue Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>"Oh Baby!" Coral &amp; Blue Setup</h3>
+                            <p>A vibrant indoor reveal backdrop blending coral and dusty blue panels, pastel balloon garlands, and glowing butterfly accents for a joyful family milestone.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_production.jpg" alt="Live Stage and Multi-Cam Production">
+                        </div>
+                        <div class="card-content">
+                            <h3>Live Stage &amp; Multi-Cam Production</h3>
+                            <p>Behind-the-scenes technical directing featuring real-time multi-camera switching and live stage monitoring for seamless concert and program coverage.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_christening.jpg" alt="Barrio Fiesta Binyagan Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>Barrio Fiesta Binyagan Setup</h3>
+                            <p>A festive Filipiniana-inspired christening stage adorned with native woven accents, lush greenery, and colorful balloon garlands welcoming baby Clyde.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_genderreveal.jpg" alt="Poolside Teddy Bear Gender Reveal">
+                        </div>
+                        <div class="card-content">
+                            <h3>Poolside Teddy Bear Gender Reveal</h3>
+                            <p>An airy outdoor "Boy or Girl?" reveal styled with giant plush teddy bears, fluffy cloud-like balloons, and cozy white seating by the pool.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_halloween.jpg" alt="Treat Yourself Halloween Candy Wall">
+                        </div>
+                        <div class="card-content">
+                            <h3>"Treat Yourself" Halloween Candy Wall</h3>
+                            <p>A spooky-chic trick-or-treat snack dispenser and candy wall framed with black-and-orange balloon clusters and warm neon signage.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images/Images-Works/other_teambuilding.jpg" alt="High-Energy Villa Team Building">
+                        </div>
+                        <div class="card-content">
+                            <h3>High-Energy Villa Team Building</h3>
+                            <p>An engaging outdoor group retreat filled with color-coded team challenges, poolside games, and spirited camaraderie.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="carousel-arrow next-arrow" onclick="slideCarousel(1)" aria-label="Next">&#10095;</button>
+        </div>
+
+        <!-- Dots Indicator sa Ilalim -->
+        <div class="carousel-dots" id="carouselDots"></div>
+    </main>
+
+    <!-- JavaScript para sa Filter + Carousel Slide -->
+    <script>
+        let currentSlide = 0;
+        let currentCategory = 'all';
+
+        function getVisibleCards() {
+            const allCards = Array.from(document.querySelectorAll('.portfolio-card'));
+            return allCards.filter(card => currentCategory === 'all' || card.classList.contains(currentCategory));
+        }
+
+        function getCardsPerView() {
+            if (window.innerWidth <= 650) return 1;
+            if (window.innerWidth <= 1024) return 2;
+            return 3;
+        }
+
+        function updateCarousel() {
+            const track = document.getElementById('carouselTrack');
+            const visibleCards = getVisibleCards();
+            const cardsPerView = getCardsPerView();
+            const maxSlide = Math.max(0, visibleCards.length - cardsPerView);
+
+            if (currentSlide > maxSlide) currentSlide = maxSlide;
+            if (currentSlide < 0) currentSlide = 0;
+
+            if (visibleCards.length > 0) {
+                const gap = 24;
+                const cardWidth = visibleCards[0].offsetWidth + gap;
+                track.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+            }
+
+            renderDots(maxSlide + 1);
+        }
+
+        function slideCarousel(direction) {
+            const visibleCards = getVisibleCards();
+            const cardsPerView = getCardsPerView();
+            const maxSlide = Math.max(0, visibleCards.length - cardsPerView);
+
+            currentSlide += direction;
+            if (currentSlide > maxSlide) currentSlide = 0;
+            if (currentSlide < 0) currentSlide = maxSlide;
+
+            updateCarousel();
+        }
+
+        function filterWorks(category, clickedButton) {
+            currentCategory = category;
+            currentSlide = 0;
+
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            clickedButton.classList.add('active');
+
+            const allCards = document.querySelectorAll('.portfolio-card');
+            allCards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            updateCarousel();
+        }
+
+        function renderDots(totalSteps) {
+            const dotsContainer = document.getElementById('carouselDots');
+            dotsContainer.innerHTML = '';
+            if (totalSteps <= 1) return;
+
+            for (let i = 0; i < totalSteps; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'dot' + (i === currentSlide ? ' active' : '');
+                dot.onclick = () => {
+                    currentSlide = i;
+                    updateCarousel();
+                };
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        window.addEventListener('load', updateCarousel);
+        window.addEventListener('resize', updateCarousel);
+    </script>
 </body>
 </html>
