@@ -5,27 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="Design/Design.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 </head>
-<body>
-    <div>
-        <div class="Header">
-            <div class="Logo">
-                <img src="Images/Logo.png">
-            </div>
-            <div class="Menu">
-                <header>
-                <nav>
-                    <ul>
-                    <li><a class="active" href="Home.html">Home</a></li>
-                    <li><a href="About Us.html">About</a></li>
-                    <li><a href="Work.html">Work</a></li>
-                    <li><a href="Contact.html">Contact</a></li>
-                    </ul>
-                </nav>
-                </header>
-            </div>
+<body class="home-page">
+    <!-- Navigation Bar -->
+    <nav class="home-navbar" aria-label="Main navigation">
+
+        <div class="home-logo">
+            <img src="Images/Logo.png" alt="EVNTFY PH Logo">
         </div>
-    </div>
-<!--  --><hr class="Hr" >
+
+        <div class="home-menu">
+            <a href="Home.html">Home</a>
+            <a href="About Us.html">About us</a>
+            <a href="Work.html">Works</a>
+            <a href="Contact.html" class="active">Contact us</a>
+            <a href="Contact.html" class="inquire-btn">Inquire now</a>
+        </div>
+
+    </nav>
+    <main class="Contact">
+
+        <!-- Left content -->
+        <section class="home-content">
+
+            <h1 class="Contact-Design">Contact Us</h1>
+
+            <h3 class="description-design">
+                Reach out to us through any of our channels
+            </h3>
+
+            <div class="image-container">
+
+                <div class="Img-contact">
+                    <img class="Img1" src="Images/Images-Contact/Contact-Person-Icon.png">
+                    <img class="Img2" src="Images/Images-Contact/Contact-Icon.png">
+                    <img class="Img3" src="Images/Images-Contact/Email-Icon.png">
+                    <img class="Img4" src="Images/Images-Contact/Location-Icon.png">
+                </div>
+
+                <div class="Description-contact">
+                    <p class="Contact-person1">Joel Arcamo</p>
+                    <p>+63 939 912 9541</p>
+                    <p>joelarcamo08@gmail.com</p>
+                    <p>Village of St. Jude, Mayao Crossing, Lucena City</p>
+                </div>
+
+            </div>
+
+            <!-- Social media icons -->
+            <div class="social-icons">
+                <img class="Img5" src="Images/Images-Contact/Facebook-Icon.png">
+                <img class="Img6" src="Images/Images-Contact/Insta-Icon.png">
+            </div>
+
+        </section>
+        <section>
+                <div class="Frame-Contact">
+                    <div class="Search-1">
+                        <input type="search" placeholder="Name">
+                        <input type="search" placeholder="Email">
+                    </div>
+                    <div class="Search-2">
+                        <input type="search" placeholder="Event type">
+                        <input type="search" placeholder="Your message...">
+                        <a>Send your message</a>
+                    </div>
+                </div>
+        </section>
+    </main>
+    
 </body>
 </html>
