@@ -1759,7 +1759,7 @@ a:focus-visible {
     position: absolute;
     left: 750px;
     z-index: 2;
-    bottom: 10px;
+    bottom: 0px;
     
 }
 
