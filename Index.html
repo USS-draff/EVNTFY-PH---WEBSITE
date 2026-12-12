@@ -7,40 +7,39 @@
     <title>EVNTFY PH | Home</title>
 
     <link rel="icon" href="Images/Logo.png">
-    <link rel="stylesheet" href="Design/Design.css">
-
-    <link rel="stylesheet" href="Design/Footer.css">  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body class="home-page">
 
-    <img src="Images/Images-Home/wave.svg" alt="" class="home-vector-shape">
-
-    <!-- Navigation Bar -->
+<!-- Navigation Bar (shared by all pages) -->
     <nav class="home-navbar" aria-label="Main navigation">
 
-        <div class="home-logo">
+        <a href="#home" class="home-logo">
             <img src="Images/Logo.png" alt="EVNTFY PH Logo">
-        </div>
+        </a>
 
         <div class="home-menu">
-            <a href="Home.html" class="active">Home</a>
-            <a href="About Us.html">About us</a>
-            <a href="Work.html">Works</a>
-            <a href="Contact.html">Contact us</a>
-            <a href="Contact.html" class="inquire-btn">Inquire now</a>
+            <a href="#home" data-nav="home" class="active">Home</a>
+            <a href="#about" data-nav="about">About us</a>
+            <a href="#work" data-nav="work">Works</a>
+            <a href="#contact" data-nav="contact">Contact us</a>
+            <a href="#contact" class="inquire-btn">Inquire now</a>
         </div>
 
     </nav>
 
-    <main class="home-hero">
+    <!-- ===================== HOME ===================== -->
+    <div class="page-view active" id="page-home">
+        <img src="Images/Images-Home/wave.svg" alt="" class="home-vector-shape">
+
+        <main class="home-hero">
 
         <img src="Images/Images-Home/wave2.svg" alt="" class="home-vector-shape-2">
 
@@ -57,7 +56,7 @@
                 memory lasts.
             </p>
 
-            <a href="Contact.html" class="contact-btn">Contact us</a>
+            <a href="#contact" class="contact-btn">Contact us</a>
 
         </section>
 
@@ -80,7 +79,7 @@
 
     </main>
 
-    <footer class="site-footer">
+        <footer class="site-footer home-footer">
 
     <img src="Images/Images-Footer/flowers-left.png" alt="" class="footer-deco footer-deco-left">
     <img src="Images/Images-Footer/leaves-right.png" alt="" class="footer-deco footer-deco-right">
@@ -95,10 +94,10 @@
         <div class="footer-col">
             <h3>Quick Links</h3>
             <ul class="footer-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="About Us.html">About us</a></li>
-                <li><a href="Work.html">Works &amp; Portfolio</a></li>
-                <li><a href="Contact.html">Contact us</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#work">Works &amp; Portfolio</a></li>
+                <li><a href="#contact">Contact us</a></li>
             </ul>
         </div>
 
@@ -131,6 +130,763 @@
     </div>
 
 </footer>
+    </div>
 
+    <!-- ===================== ABOUT US ===================== -->
+    <div class="page-view" id="page-about">
+        <main class="about-section">
+        <div class="about-image">
+            <div class="photo-glow"></div>
+            <img
+                src="Images/Images-About Us/photo-event.png"
+                alt="Eventify event setup"
+                class="main-event-img"
+            >
+        </div>
+
+        <div class="about-content">
+            <h1>About Us</h1>
+            <h2>
+                Make every moment unforgettable with Eventify!
+            </h2>
+            <p>
+                From emcees and beautiful bouquets to giveaways, catering,
+                photography, and photobooth services, we bring everything
+                together in one complete package customized to your needs
+                and designed to make your special event truly memorable!
+            </p>
+            <a href="#work" class="learn-btn">
+                Learn now <span>→</span>
+            </a>
+        </div>
+
+        <img
+            src="Images/Images-About Us/side-corner-flower.png"
+            alt=""
+            class="corner-flower"
+        >
+    </main>
+
+        <footer class="site-footer">
+        <img
+            src="Images/Images-About Us/side-corner-flower.png"
+            alt=""
+            class="footer-corner-flower"
+        >
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <img
+                    src="Images/Logo.png"
+                    alt="Eventify Logo"
+                    class="footer-logo"
+                >
+                <p>
+                    Let's make your special occasions<br>
+                    unforgettable.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <div class="footer-line"></div>
+                <a href="#home">Home</a>
+                <a href="#about">About us</a>
+                <a href="#work">Works &amp; Portfolio</a>
+                <a href="#contact">Contact us</a>
+            </div>
+            
+            <div class="footer-column contact-column">
+                <h3>Get in Touch</h3>
+                <div class="footer-line"></div>
+                <p>
+                    <i class="fa-solid fa-user"></i>
+                    Joel Arcamo
+                </p>
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +63 939 912 9541
+                </p>
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    joelarcamo08@gmail.com
+                </p>
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Village of St. Jude, Mayao Crossing, Lucena City
+                </p>
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="footer-column social-column">
+                <h3>Follow Us</h3>
+                <div class="footer-line"></div>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Eventify Ph. Alright reserved.
+            </p>
+            <div class="footer-divider"></div>
+            <p>
+                Design with ♡ for your special moments.
+            </p>
+        </div>
+    </footer>
+    </div>
+
+    <!-- ===================== WORKS & PORTFOLIO ===================== -->
+    <div class="page-view" id="page-work">
+        <main class="works-section">
+        <div class="works-header">
+            <h1>Works and Portfolio</h1>
+            <p>Moments we've beautifully curated.</p>
+        </div>
+
+        <!-- Pill Container ng Filter Buttons -->
+        <div class="filter-bar-wrapper">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterWorks('all', this)">All</button>
+                <button class="filter-btn" onclick="filterWorks('weddings', this)">Weddings</button>
+                <button class="filter-btn" onclick="filterWorks('birthday', this)">Birthday</button>
+                <button class="filter-btn" onclick="filterWorks('others', this)">Others</button>
+            </div>
+        </div>
+
+        <!-- Carousel Container (Arrows + Cards) -->
+        <div class="carousel-container">
+            <button class="carousel-arrow prev-arrow" onclick="slideCarousel(-1)" aria-label="Previous">&#10094;</button>
+
+            <div class="carousel-viewport" id="carouselViewport">
+                <div class="carousel-track" id="carouselTrack">
+
+                    <!-- ================= WEDDINGS ================= -->
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images-Works/wedding_proposal.jpg" alt="Crimson Floral Ring Proposal">
+                        </div>
+                        <div class="card-content">
+                            <h3>Crimson Floral Ring Proposal</h3>
+                            <p>A romantic evening proposal framed by a vibrant crimson floral ring arch, glowing "Will You Marry Me?" signage, and warm pathway lights.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images-Works/wedding_catering.jpg" alt="Garden Buffet and Chafing Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>Garden Buffet &amp; Chafing Setup</h3>
+                            <p>An inviting al fresco catering station with gleaming gold chafers, trailing greenery, crisp tableware, and lush garden surroundings.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images-Works/wedding_giveaways.jpg" alt="Curated Keepsakes and Giveaways">
+                        </div>
+                        <div class="card-content">
+                            <h3>Curated Keepsakes &amp; Giveaways</h3>
+                            <p>Thoughtfully packed guest favors featuring woven bags, personalized pouches, pocket mirrors, and keepsake plates tied with ribbon accents.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images-Works/wedding_work2.jpg" alt="Sunlit Glasshouse Table Styling">
+                        </div>
+                        <div class="card-content">
+                            <h3>Sunlit Glasshouse Table Styling</h3>
+                            <p>An intimate reception table beside floor-to-ceiling glass and greenery, styled with woven chargers, crystal glassware, and blush rose centerpieces.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card weddings">
+                        <div class="card-image">
+                            <img src="Images-Works/wedding_work1.jpg" alt="Grand Chandelier Ballroom Styling">
+                        </div>
+                        <div class="card-content">
+                            <h3>Grand Chandelier Ballroom Styling</h3>
+                            <p>A sweeping ballroom reception featuring crystal chandeliers, tiered floral stairs, warm table lamps, and dramatic atmospheric lighting.</p>
+                        </div>
+                    </div>
+
+                    <!-- ================= BIRTHDAY ================= -->
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_photoshoot.jpg" alt="Golden Hour Debut">
+                        </div>
+                        <div class="card-content">
+                            <h3>Golden Hour Debut</h3>
+                            <p>An intimate, dramatic portrait capturing the debutante in a shimmering gown bathed in warm golden light ahead of her milestone celebration.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_grazing table.jpg" alt="Festive Grazing and Kakanin Spread">
+                        </div>
+                        <div class="card-content">
+                            <h3>Festive Grazing &amp; Kakanin Spread</h3>
+                            <p>A colorful, abundant spread of fresh fruits, sweets, snacks, and local treats styled to welcome guests with warmth and variety.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_booth.jpg" alt="Floral Scent and Photo Keepsake Bar">
+                        </div>
+                        <div class="card-content">
+                            <h3>Floral Scent &amp; Photo Keepsake Bar</h3>
+                            <p>A charming keepsake station accented with pastel florals, framed scent displays, and instant photo memories for guests to take home.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_cake.jpg" alt="Little Train 1st Birthday Cake">
+                        </div>
+                        <div class="card-content">
+                            <h3>Little Train 1st Birthday Cake</h3>
+                            <p>A sweet two-tiered sky-blue and cream cake topped with adorable teddy bears and a toy train for a joyful first birthday milestone.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_debut.jpg" alt="Eliana's 18th Grand Entrance">
+                        </div>
+                        <div class="card-content">
+                            <h3>Debutant's Grand Entrance</h3>
+                            <p>A timeless black-and-white moment as the debutante steps into her 18th birthday celebration alongside her loved ones and welcome styling.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card birthday">
+                        <div class="card-image">
+                            <img src="Images-Works/birthday_70th.jpg" alt="Fabulous 70th Floral Stage">
+                        </div>
+                        <div class="card-content">
+                            <h3>Fabulous 70th Floral Stage</h3>
+                            <p>A radiant pink and gold backdrop framed with lush florals, glowing accents, and a white settee honoring a beloved 70th birthday milestone.</p>
+                        </div>
+                    </div>
+
+                    <!-- ================= OTHERS ================= -->
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_photobooth.jpg" alt="Playful Photo Booth Props Bar">
+                        </div>
+                        <div class="card-content">
+                            <h3>Playful Photo Booth Props Bar</h3>
+                            <p>A lively assortment of witty handheld signboards, novelty glasses, and themed headbands arranged for fun, candid guest snapshots.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_backdrop.jpg" alt="Oh Baby Coral and Blue Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>"Oh Baby!" Coral &amp; Blue Setup</h3>
+                            <p>A vibrant indoor reveal backdrop blending coral and dusty blue panels, pastel balloon garlands, and glowing butterfly accents for a joyful family milestone.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_production.jpg" alt="Live Stage and Multi-Cam Production">
+                        </div>
+                        <div class="card-content">
+                            <h3>Live Stage &amp; Multi-Cam Production</h3>
+                            <p>Behind-the-scenes technical directing featuring real-time multi-camera switching and live stage monitoring for seamless concert and program coverage.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_christening.jpg" alt="Barrio Fiesta Binyagan Setup">
+                        </div>
+                        <div class="card-content">
+                            <h3>Barrio Fiesta Binyagan Setup</h3>
+                            <p>A festive Filipiniana-inspired christening stage adorned with native woven accents, lush greenery, and colorful balloon garlands welcoming baby Clyde.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_genderreveal.jpg" alt="Poolside Teddy Bear Gender Reveal">
+                        </div>
+                        <div class="card-content">
+                            <h3>Poolside Teddy Bear Gender Reveal</h3>
+                            <p>An airy outdoor "Boy or Girl?" reveal styled with giant plush teddy bears, fluffy cloud-like balloons, and cozy white seating by the pool.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_halloween.jpg" alt="Treat Yourself Halloween Candy Wall">
+                        </div>
+                        <div class="card-content">
+                            <h3>"Treat Yourself" Halloween Candy Wall</h3>
+                            <p>A spooky-chic trick-or-treat snack dispenser and candy wall framed with black-and-orange balloon clusters and warm neon signage.</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card others">
+                        <div class="card-image">
+                            <img src="Images-Works/other_teambuilding.jpg" alt="High-Energy Villa Team Building">
+                        </div>
+                        <div class="card-content">
+                            <h3>High-Energy Villa Team Building</h3>
+                            <p>An engaging outdoor group retreat filled with color-coded team challenges, poolside games, and spirited camaraderie.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="carousel-arrow next-arrow" onclick="slideCarousel(1)" aria-label="Next">&#10095;</button>
+        </div>
+
+        <!-- Dots Indicator sa Ilalim -->
+        <div class="carousel-dots" id="carouselDots"></div>
+    </main>
+
+        <footer class="footer">
+
+    <!-- Decorative Flowers -->
+    <img src="Images/Images-Footer/flowers-left.png" class="floral-left" alt="">
+    <img src="Images/Images-Footer/leaves-right.png" class="floral-right" alt="">
+
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-column brand-column">
+
+            <img src="Images/Logo.png" class="footer-logo" alt="Evntfy Logo">
+
+            <p>
+                Let's make your special<br>
+                occasions unforgettable.
+            </p>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-column">
+
+            <h2>Quick Links</h2>
+            <div class="footer-line"></div>
+
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#work">Works & Portfolio</a></li>
+                <li><a href="#contact">Contact us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-column contact-column">
+
+            <h2>Get in Touch</h2>
+            <div class="footer-line"></div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <p>Joel Arcamo</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <p>+63 939 912 9541</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+                <p>joelarcamo08@gmail.com</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <p>Village of St. Jude, Mayao Crossing, Lucena City</p>
+            </div>
+
+        </div>
+
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-column social-column">
+
+            <h2>Follow Us</h2>
+            <div class="footer-line"></div>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+    <div class="footer-bottom">
+
+        <p>© 2026 Evntfy Ph. All right reserved.</p>
+
+        <div class="bottom-line"></div>
+
+        <p>Design with ♡ for your special moments.</p>
+
+    </div>
+
+</footer>
+    </div>
+
+    <!-- ===================== CONTACT US ===================== -->
+    <div class="page-view" id="page-contact">
+        <main class="Contact">
+        
+        <!-- Left content -->
+        <section class="home-content">
+
+            <h1 class="Contact-Design">Contact Us</h1>
+
+            <h3 class="description-design">
+                Reach out to us through any of our channels
+            </h3>
+
+            <div class="image-container">
+
+                <div class="Img-contact">
+                    <img class="Img1" src="Images/Images-Contact/Contact-Person-Icon.png">
+                    <img class="Img2" src="Images/Images-Contact/Contact-Icon.png">
+                    <img class="Img3" src="Images/Images-Contact/Email-Icon.png">
+                    <img class="Img4" src="Images/Images-Contact/Location-Icon.png">
+                </div>
+
+                <div class="Description-contact">
+                    <p class="Contact-person1">Joel Arcamo</p>
+                    <p>+63 939 912 9541</p>
+                    <p>joelarcamo08@gmail.com</p>
+                    <p>Village of St. Jude, Mayao Crossing, Lucena City</p>
+                </div>
+
+            </div>
+
+            <!-- Social media icons -->
+            <div class="contact-social-icons">
+                <a href="https://www.facebook.com/profile.php?id=61561415183896&rdid=PgjJz6vWdDqSc1L8&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19Gtp9SBg2%2F#" target="_blank" rel="noopener">
+                    <img class="Img5" src="Images/Images-Contact/Facebook-Icon.png" alt="facebook page">
+                </a>
+                <a href="#">
+                    <img class="Img6" src="Images/Images-Contact/Insta-Icon.png" alt="instagram page">
+                </a>
+            </div>
+
+
+        </section>
+        <!-- Right side content -->
+        <section class="F">
+                <div class="Frame-Contact">
+                    <div class="Search-1">
+                        <input class="search-0" type="search" placeholder="Name">
+                        <input class="search-1" type="search" placeholder="Email">
+                    </div>
+                    <div class="Search-2">
+                        <select class="search-2">
+                            <option >Event type</option>
+                            <option >Wedding</option>
+                            <option >Debut</option>
+                            <option >Birthday Celebration</option>
+                            <option>Gender reveal</option>
+                            <option>Others</option>
+                        </select>
+                        <textarea class="search-3" placeholder="Your message..."></textarea>
+                    </div>
+                    <div class="Button">
+                        <a href="#" class="Btn">Send your message</a>
+                    </div>
+                </div>  
+        </section>
+        <section class="Contact-main-bg">
+            <div class="Contact-bg-img">
+                <img class="Bg1" src="Images/Images-Contact/TCB.png">
+                <img class="Bg2" src="Images/Images-Contact/CB.png">
+                <img class="Bg3" src="Images/Images-Contact/CB-1.png">
+        </div>
+        </section>
+    </main>
+
+        <footer class="footer">
+
+    <!-- Decorative Flowers -->
+    <img src="Images/Images-Footer/flowers-left.png" class="floral-left" alt="">
+    <img src="Images/Images-Footer/leaves-right.png" class="floral-right" alt="">
+
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-column brand-column">
+
+            <img src="Images/Logo.png" class="footer-logo" alt="Evntfy Logo">
+
+            <p>
+                Let's make your special<br>
+                occasions unforgettable.
+            </p>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-column">
+
+            <h2>Quick Links</h2>
+            <div class="footer-line"></div>
+
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#work">Works & Portfolio</a></li>
+                <li><a href="#contact">Contact us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-column contact-column">
+
+            <h2>Get in Touch</h2>
+            <div class="footer-line"></div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <p>Joel Arcamo</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <p>+63 939 912 9541</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+                <p>joelarcamo08@gmail.com</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <p>Village of St. Jude, Mayao Crossing, Lucena City</p>
+            </div>
+
+        </div>
+
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-column social-column">
+
+            <h2>Follow Us</h2>
+            <div class="footer-line"></div>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+    <div class="footer-bottom">
+
+        <p>© 2026 Evntfy Ph. All right reserved.</p>
+
+        <div class="bottom-line"></div>
+
+        <p>Design with ♡ for your special moments.</p>
+
+    </div>
+
+</footer>
+    </div>
+
+    <!-- Filter + Carousel + Page switching -->
+    <script>
+        let currentSlide = 0;
+        let currentCategory = 'all';
+
+        function getVisibleCards() {
+            const allCards = Array.from(document.querySelectorAll('.portfolio-card'));
+            return allCards.filter(card => currentCategory === 'all' || card.classList.contains(currentCategory));
+        }
+
+        function getCardsPerView() {
+            if (window.innerWidth <= 650) return 1;
+            if (window.innerWidth <= 1024) return 2;
+            return 3;
+        }
+
+        function updateCarousel() {
+            const track = document.getElementById('carouselTrack');
+            const visibleCards = getVisibleCards();
+            const cardsPerView = getCardsPerView();
+            const maxSlide = Math.max(0, visibleCards.length - cardsPerView);
+
+            if (currentSlide > maxSlide) currentSlide = maxSlide;
+            if (currentSlide < 0) currentSlide = 0;
+
+            if (visibleCards.length > 0) {
+                const gap = 24;
+                const cardWidth = visibleCards[0].offsetWidth + gap;
+                track.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+            }
+
+            renderDots(maxSlide + 1);
+        }
+
+        function slideCarousel(direction) {
+            const visibleCards = getVisibleCards();
+            const cardsPerView = getCardsPerView();
+            const maxSlide = Math.max(0, visibleCards.length - cardsPerView);
+
+            currentSlide += direction;
+            if (currentSlide > maxSlide) currentSlide = 0;
+            if (currentSlide < 0) currentSlide = maxSlide;
+
+            updateCarousel();
+        }
+
+        function filterWorks(category, clickedButton) {
+            currentCategory = category;
+            currentSlide = 0;
+
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            clickedButton.classList.add('active');
+
+            const allCards = document.querySelectorAll('.portfolio-card');
+            allCards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            updateCarousel();
+        }
+
+        function renderDots(totalSteps) {
+            const dotsContainer = document.getElementById('carouselDots');
+            dotsContainer.innerHTML = '';
+            if (totalSteps <= 1) return;
+
+            for (let i = 0; i < totalSteps; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'dot' + (i === currentSlide ? ' active' : '');
+                dot.onclick = () => {
+                    currentSlide = i;
+                    updateCarousel();
+                };
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateCarouselIfVisible() {
+            if (document.getElementById('page-work').classList.contains('active')) updateCarousel();
+        }
+        window.addEventListener('load', updateCarouselIfVisible);
+        window.addEventListener('resize', updateCarouselIfVisible);
+
+        /* ===== Page switching (Home / About / Works / Contact) ===== */
+        const PAGES = {
+            home:    { id: 'page-home',    title: 'EVNTFY PH | Home' },
+            about:   { id: 'page-about',   title: 'About Us | Eventify' },
+            work:    { id: 'page-work',    title: 'Works and Portfolio | EVNTFY PH' },
+            contact: { id: 'page-contact', title: 'Contact Us | EVNTFY PH' }
+        };
+
+        function showPage(name) {
+            if (!PAGES[name]) name = 'home';
+
+            Object.keys(PAGES).forEach(key => {
+                document.getElementById(PAGES[key].id).classList.toggle('active', key === name);
+            });
+
+            document.querySelectorAll('.home-menu a[data-nav]').forEach(link => {
+                link.classList.toggle('active', link.dataset.nav === name);
+            });
+
+            document.title = PAGES[name].title;
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+
+            if (name === 'work') updateCarousel();
+        }
+
+        window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
+        showPage(location.hash.slice(1));
+    </script>
 </body>
 </html>

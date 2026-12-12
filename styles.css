@@ -2789,3 +2789,181 @@ body {
         height: 160px;
     }
 }
+
+
+/* =================================
+   SINGLE-PAGE VIEW SWITCHING
+   (added when pages were merged into index.html)
+================================= */
+
+.page-view {
+    display: none;
+}
+
+.page-view.active {
+    display: block;
+}
+
+
+/* =================================
+   HOME FOOTER (formerly footer.css)
+   Scoped with .home-footer so it no longer
+   affects the other pages' footers.
+================================= */
+
+.site-footer.home-footer {
+    position: relative;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: #302B29;
+    background: linear-gradient(to right, #FBE8D7, #F7E4D2);
+}
+
+/* Decorations */
+.home-footer .footer-deco {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+}
+.home-footer .footer-deco-left  { left: 0;  bottom: 0; height: 60%; }
+.home-footer .footer-deco-right { right: 0; top: 0;    height: 90%; }
+
+/* Main row */
+.home-footer .footer-main {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.4fr 1fr;
+    gap: 40px;
+    padding: 40px 9% 30px;
+    align-items: start;
+}
+
+.home-footer .footer-brand {
+    text-align: center;
+}
+.home-footer .footer-brand img {
+    width: 90px;
+    height: auto;
+}
+.home-footer .footer-brand p {
+    font-size: 13px;
+    margin: 10px auto 0;
+    max-width: 180px;
+}
+
+/* Headings with the short orange underline */
+.home-footer .footer-col h3 {
+    display: inline-block;
+    margin: 0 0 18px;
+    padding-bottom: 4px;
+    font-size: 20px;
+    font-weight: 400;
+    border-bottom: 2px solid #A85C40;
+}
+
+/* Quick links */
+.home-footer .footer-links,
+.home-footer .footer-contact {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.home-footer .footer-links li { margin-bottom: 8px; }
+
+.home-footer a {
+    color: #302B29;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.home-footer a:hover {
+    color: #A85C40;
+    text-decoration: none;
+}
+
+/* Contact rows */
+.home-footer .footer-contact li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.home-footer .icon-circle {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #A85C40;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+/* Social icons */
+.home-footer .footer-social {
+    display: flex;
+    gap: 14px;
+}
+.home-footer .footer-social a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #A85C40;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+.home-footer .footer-social a:hover {
+    background: #87452F;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Bottom bar */
+.home-footer .footer-bottom {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 14px 9%;
+    background: #5A3A2E;
+    color: #fff;
+    font-size: 11px;
+}
+.home-footer .footer-bottom p { margin: 0; white-space: nowrap; }
+.home-footer .footer-line {
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Responsive */
+
+@media screen and (min-width: 901px) {
+    .site-footer.home-footer {
+        height: 283px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home-footer .footer-main {
+        flex: 1;               /* takes all the space above the bottom bar */
+        padding-top: 30px;
+        padding-bottom: 0;
+    }
+
+    .home-footer .footer-bottom {
+        height: 48px;          /* bottom bar height, adjust to match Figma */
+        padding-top: 0;
+        padding-bottom: 0;
+        box-sizing: border-box;
+    }
+}
